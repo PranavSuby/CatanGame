@@ -114,11 +114,11 @@ else just needs the link.)
 
 ### 🔄 Updating
 
-The app checks for updates by itself: when it opens, the badge in the top-right corner of the
-start/setup screen shows **“Up to date”** — or **“vX.Y.Z available — download”** when a newer
-version exists. Click the green badge to grab the new zip, then **run the same installer again** —
-it overwrites your install in place, and your “Catan” launcher keeps working. Close the app first
-if it's running.
+The app updates itself: when it opens, the badge in the top-right corner of the start/setup screen
+shows **“Up to date”** — or **“vX.Y.Z available — update”** when a newer version exists. Click the
+green badge and the app **downloads the new version, installs it over itself, and restarts** —
+nothing to download or run by hand. (If the automatic update ever fails, the badge falls back to a
+download link: grab the zip and run the same installer again.)
 
 *(Players who only join never need to update — they always get the host's version.)*
 
