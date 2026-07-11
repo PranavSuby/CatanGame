@@ -114,9 +114,11 @@ else just needs the link.)
 
 ### 🔄 Updating
 
-When a new version comes out, download the newer zip and **run the same installer again** — it
-overwrites your install in place, and your “Catan” launcher keeps working. Close the app first if
-it's running. Your current version shows on the startup line and in the in-game **ⓘ** panel.
+The app checks for updates by itself: when it opens, the badge in the top-right corner of the
+start/setup screen shows **“Up to date”** — or **“vX.Y.Z available — download”** when a newer
+version exists. Click the green badge to grab the new zip, then **run the same installer again** —
+it overwrites your install in place, and your “Catan” launcher keeps working. Close the app first
+if it's running.
 
 *(Players who only join never need to update — they always get the host's version.)*
 
@@ -129,7 +131,7 @@ it's running. Your current version shows on the startup line and in the in-game 
   information (hands, dev cards) stays hidden.
 - **Your PC is never directly exposed.** The server binds to `localhost` only. Sharing spins up a
   **Cloudflare quick tunnel** — an *outbound* connection — so there are no open inbound ports and your
-  home IP is never published. A LAN-only mode (`CATAN_LAN=1`) is available as a fallback.
+  home IP is never published.
 - **No accounts, no tracking, no fees.** Everything runs on your machine.
 
 ---
